@@ -1,0 +1,18 @@
+{
+  "name": "multifunctional-chess",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "render:pieces": "mkdir -p public/pieces && blender -b -P scripts/render_chess_pieces.py -- public/pieces"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.7"
+  }
+}
